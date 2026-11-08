@@ -11,6 +11,13 @@ Prompt edits and model upgrades break things quietly. A one-line tweak that fixe
 
 Needs Python 3.11+ and git. No API key: the bundled `stub` provider returns canned responses.
 
+<details>
+<summary>Watch the offline checks pass and fail</summary>
+
+![RegressGuard terminal demo showing three passing checks and exit code 0, then one passing check, two failing checks, and exit code 1.](https://raw.githubusercontent.com/fainir/fainir/24f61c33983a2fa9895200e8547419b1f157d95f/assets/regressguard-offline.gif)
+
+</details>
+
 ```bash
 git clone https://github.com/fainir/regressguard.git
 cd regressguard
