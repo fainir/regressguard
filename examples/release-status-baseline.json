@@ -1,0 +1,4 @@
+{
+  "Return the status for a completed documentation check.": "ready",
+  "Return the status for a documentation check that must be rerun.": "hold"
+}
