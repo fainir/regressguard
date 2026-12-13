@@ -1,0 +1,24 @@
+{
+  "version": "0",
+  "description": "Check the exact status label a release checklist parses.",
+  "cases": [
+    {
+      "input": "Return the status for a completed documentation check.",
+      "assertions": [
+        {
+          "type": "exact",
+          "value": "ready"
+        }
+      ]
+    },
+    {
+      "input": "Return the status for a documentation check that must be rerun.",
+      "assertions": [
+        {
+          "type": "exact",
+          "value": "hold"
+        }
+      ]
+    }
+  ]
+}

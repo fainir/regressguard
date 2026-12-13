@@ -58,6 +58,26 @@ regressguard: 1 passed, 2 failed
 exit code: 1
 ```
 
+### Try a second case on a release checklist
+
+The caller expects exactly `ready` or `hold`. Run these commands from the root of the checkout with Python 3.11 or newer.
+
+```sh
+python3 -m eval_runner.cli --prompt '{{input}}' \
+  --cases examples/release-status-cases.json --provider stub \
+  --stub-responses examples/release-status-baseline.json
+```
+
+The baseline passes both cases and exits `0`. For the next check, use a reply that changes `ready` to `Ready.`.
+
+```sh
+python3 -m eval_runner.cli --prompt '{{input}}' \
+  --cases examples/release-status-cases.json --provider stub \
+  --stub-responses examples/release-status-changed.json
+```
+
+One case fails and the command exits `1`. In your next prompt edit, pick one value a caller depends on and repeat the pass/fail check with saved replies. If you report the result in [Issues](https://github.com/fainir/regressguard/issues), share the exit codes or the assertion type.
+
 ## Install
 
 RegressGuard is not published on PyPI. Install it from GitHub:
