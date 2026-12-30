@@ -7,6 +7,8 @@ A small, self-hosted CLI for developers shipping LLM features: run a prompt temp
 
 Prompt edits and model upgrades break things quietly. A one-line tweak that fixes one bug report can change the output shape for inputs nobody re-checked. RegressGuard turns "I read a few outputs and it looked fine" into a case file that runs on every pull request: each case is an input plus checks (`exact`, `contains`, `regex`, `llm-judge`), and the exit code tells CI whether they all still pass.
 
+New to this? [Prompt regression testing: how it works, with an example to run](docs/prompt-regression-testing.md).
+
 ## Quick start
 
 Needs Python 3.11+ and git. No API key: the bundled `stub` provider returns canned responses.

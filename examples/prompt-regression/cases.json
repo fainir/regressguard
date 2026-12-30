@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "input": "Where is my order 4417?",
+      "assertions": [
+        { "type": "contains", "value": "4417" }
+      ]
+    },
+    {
+      "input": "The mug arrived broken. I want my money back!",
+      "assertions": [
+        { "type": "regex", "value": "(?i)sorry" },
+        { "type": "regex", "value": "(?is)^(?!.*(will refund|full refund))" }
+      ]
+    }
+  ]
+}
